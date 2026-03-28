@@ -30,7 +30,7 @@ cat > "$PLIST_PATH" <<EOF
     <string>${PATCH_SCRIPT}</string>
   </array>
   <key>StartInterval</key>
-  <integer>300</integer>
+  <integer>604800</integer>
   <key>RunAtLoad</key>
   <true/>
   <key>StandardOutPath</key>
@@ -48,7 +48,7 @@ launchctl load -w "$PLIST_PATH"
 echo ""
 echo "✓ 安装完成"
 echo "  补丁脚本: $PATCH_SCRIPT"
-echo "  launchd 任务: $PLIST_LABEL (每 5 分钟检查一次更新)"
+echo "  launchd 任务: $PLIST_LABEL (每 7 天检查一次更新)"
 echo ""
 echo "卸载方法:"
 echo "  launchctl unload $PLIST_PATH && rm $PLIST_PATH"
